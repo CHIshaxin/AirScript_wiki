@@ -1,6 +1,6 @@
 # AirScript 文档镜像索引
 
-由 [airsheet.wps.cn/docs](https://airsheet.wps.cn/docs/) 自动抓取生成（最近一次：2026-11-01 10:25 UTC）。
+由 [airsheet.wps.cn/docs](https://airsheet.wps.cn/docs/) 自动抓取生成（最近一次：2026-12-01 20:20 UTC）。
 当前共收录 **2631** 个页面。
 内容版权归金山文档/ WPS 官方所有，此处仅作离线查阅与检索之用。
 
